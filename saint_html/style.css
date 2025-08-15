@@ -1,0 +1,61 @@
+body{
+    font-weight: Bold;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background: linear-gradient(135deg, goldenrod, #f3cb5d);
+}
+
+.Saint-img{
+    width:250px;
+    height: 400px;
+    display: flex;
+    align-items: center;
+}
+.Introduction{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+.heading1{
+    color:antiquewhite;
+    background-color: rgb(13, 13, 57);
+    border: 2px solid rgb(11, 224, 15);
+    padding: 6px
+}
+.summary{
+    display:flex;
+    flex-direction: column;
+    font-weight: 300;
+    color: rgb(13, 13, 57)
+}
+h2{
+    color:antiquewhite;
+    background-color: rgb(13, 13, 57);
+    border: 2px solid rgb(12, 222, 212);
+    padding: 6px
+}
+
+.me{
+    display:flex;
+}
+.Java{
+    width: 250px;
+}
+
+h3{
+    color:antiquewhite;
+    background-color: rgb(13, 13, 57);
+    border: 2px solid rgb(255, 14, 6);
+    padding: 6px;
+}
+
+.School{
+    width: 400px;
+}
+
+h4{
+    color:antiquewhite;
+    background-color: rgb(13, 13, 57);
+    border: 2px solid rgb(255, 14, 6);
+    padding: 6px;
+}
